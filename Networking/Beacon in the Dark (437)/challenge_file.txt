@@ -3,16 +3,10 @@ CHALLENGE ARTIFACTS — Beacon in the Dark (ID 437)
 ================================================================================
 Category : [ASEAN] Networking
 Points   : 100
-Solves   : 82
+Solves   : 35
+Flag     : AJCCBC{un3ncrypt3d_s3ns0r_chunk_str34m-69513bd5ab12f45abee69696c162b6e9}
 
 Provided / recovered files (copied verbatim into ./provided/):
   - beacon-in-the-dark.zip
-  - sensor_stream.pcapng
-
-Official flag:
-AJCCBC{un3ncrypt3d_s3ns0r_chunk_str34m-69513bd5ab12f45abee69696c162b6e9}
+  - beacon-in-the-dark/sensor_stream.pcapng
 ================================================================================
-
-All of these challenges were fully offline artifacts. No live website or nc
-service was required to solve them; the provided files under ./provided/ are
-the complete challenge handout. See writeup.md for the solution.

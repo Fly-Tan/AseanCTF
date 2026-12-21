@@ -1,0 +1,13 @@
+================================================================================
+CHALLENGE ARTIFACTS — Silent Wire (ID 439)
+================================================================================
+Category : [ASEAN] Networking
+Points   : 300
+Solves   : 74
+Flag     : AJCCBC{grpc_pr0t0buf_http2_d1ss3ct-6d88331d45745e55d439f183cf09bcf7}
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - silent-wire.zip
+  - silent-wire/sslkeys.log
+  - silent-wire/traffic.pcapng
+================================================================================

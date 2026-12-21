@@ -3,7 +3,7 @@
 - **Challenge ID:** 437
 - **Category:** [ASEAN] Networking
 - **Reward:** 100 PTS
-- **Solves:** 82
+- **Solves:** 35
 - **Flag:** `AJCCBC{un3ncrypt3d_s3ns0r_chunk_str34m-69513bd5ab12f45abee69696c162b6e9}`
 
 ## Mission briefing

@@ -3,7 +3,7 @@
 - **Challenge ID:** 428
 - **Category:** [ASEAN] Cryptography
 - **Reward:** 300 PTS
-- **Solves:** 89
+- **Solves:** 123
 - **Flag:** `AJCCBC{lll_sh0rt_v3ct0r_lwe_brk-5a5c640312c6ee24db460c9dab89f99a}`
 
 ## Mission briefing

@@ -1,0 +1,12 @@
+================================================================================
+CHALLENGE ARTIFACTS — Rogue MDM Core (ID 434)
+================================================================================
+Category : [ASEAN] Mobile Security
+Points   : 200
+Solves   : 44
+Flag     : AJCCBC{jn1_sbox_ch3ck5um-7e750c1d7798b48ed0d4499c9467acaf}
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - rogue_mdm_core.zip
+  - rogue_mdm_core/RogueMDM.apk
+================================================================================

@@ -3,16 +3,11 @@ CHALLENGE ARTIFACTS — Echo KEM (ID 428)
 ================================================================================
 Category : [ASEAN] Cryptography
 Points   : 300
-Solves   : 89
+Solves   : 123
+Flag     : AJCCBC{lll_sh0rt_v3ct0r_lwe_brk-5a5c640312c6ee24db460c9dab89f99a}
 
 Provided / recovered files (copied verbatim into ./provided/):
-  - echo_kem.py
   - public_data.json
-
-Official flag:
-AJCCBC{lll_sh0rt_v3ct0r_lwe_brk-5a5c640312c6ee24db460c9dab89f99a}
+  - lll_basis.npy
+  - echo_kem.py
 ================================================================================
-
-All of these challenges were fully offline artifacts. No live website or nc
-service was required to solve them; the provided files under ./provided/ are
-the complete challenge handout. See writeup.md for the solution.

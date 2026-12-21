@@ -4,15 +4,9 @@ CHALLENGE ARTIFACTS — Shadow Courier (ID 435)
 Category : [ASEAN] Mobile Security
 Points   : 100
 Solves   : 49
+Flag     : AJCCBC{d33p_l1nk_dr0pp3r-f7e289bcabf53dbe35d152ada6d386a6}
 
 Provided / recovered files (copied verbatim into ./provided/):
   - shadow_courier.zip
-  - DeepLinkDropper.apk
-
-Official flag:
-AJCCBC{d33p_l1nk_dr0pp3r-f7e289bcabf53dbe35d152ada6d386a6}
+  - shadow_courier/DeepLinkDropper.apk
 ================================================================================
-
-All of these challenges were fully offline artifacts. No live website or nc
-service was required to solve them; the provided files under ./provided/ are
-the complete challenge handout. See writeup.md for the solution.

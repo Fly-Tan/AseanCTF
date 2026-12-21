@@ -1,0 +1,12 @@
+================================================================================
+CHALLENGE ARTIFACTS — Stealth DRM Guard (ID 436)
+================================================================================
+Category : [ASEAN] Mobile Security
+Points   : 300
+Solves   : 39
+Flag     : AJCCBC{fr1da_unh00k_gu4rd-dede786c3f19938f9c9454ad1a8dcba8}
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - stealth_drm_guard.zip
+  - stealth_drm_guard/StealthDRM.apk
+================================================================================

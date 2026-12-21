@@ -3,17 +3,11 @@ CHALLENGE ARTIFACTS — Ticket Sentinel (ID 430)
 ================================================================================
 Category : [ASEAN] Cryptography
 Points   : 200
-Solves   : 98
+Solves   : 125
+Flag     : AJCCBC{gcm_f0rb1dd3n_gh4sh_k3y-c0df528bedafd8af5cb5a6e7cb78231b}
 
 Provided / recovered files (copied verbatim into ./provided/):
   - dispatch_service.py
   - gf2p128.py
   - intercepted_tickets.json
-
-Official flag:
-AJCCBC{gcm_f0rb1dd3n_gh4sh_k3y-c0df528bedafd8af5cb5a6e7cb78231b}
 ================================================================================
-
-All of these challenges were fully offline artifacts. No live website or nc
-service was required to solve them; the provided files under ./provided/ are
-the complete challenge handout. See writeup.md for the solution.

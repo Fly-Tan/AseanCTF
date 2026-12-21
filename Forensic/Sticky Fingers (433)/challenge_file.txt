@@ -1,0 +1,11 @@
+================================================================================
+CHALLENGE ARTIFACTS — Sticky Fingers (ID 433)
+================================================================================
+Category : [ASEAN] Forensic
+Points   : 100
+Solves   : 0
+Flag     : AJCCBC{usb_sn1ff_sh3llb4g-8e74997a1e763169d9d30fdf08f2f778}
+
+Provided / recovered files (copied verbatim into ./provided/):
+  (none — live web service or online artifact)
+================================================================================

@@ -1,0 +1,12 @@
+================================================================================
+CHALLENGE ARTIFACTS — Echoes of Exfiltration (ID 438)
+================================================================================
+Category : [ASEAN] Networking
+Points   : 200
+Solves   : 11
+Flag     : AJCCBC{dns_subd0m41n_c0v3rt_3xf1l-f346038e59d23622173734bc6312b5f9}
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - echoes-of-exfiltration.zip
+  - echoes-of-exfiltration/capture.pcap
+================================================================================
