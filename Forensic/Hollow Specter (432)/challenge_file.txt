@@ -1,0 +1,11 @@
+================================================================================
+CHALLENGE ARTIFACTS — Hollow Specter (ID 432)
+================================================================================
+Category : [ASEAN] Forensic
+Points   : 300
+Solves   : 0
+Flag     : UNKNOWN
+
+Provided / recovered files (copied verbatim into ./provided/):
+  (none — live web service or online artifact)
+================================================================================
