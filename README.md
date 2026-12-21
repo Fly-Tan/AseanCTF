@@ -12,7 +12,10 @@ for the ASEAN StarQuest CTF 2026 (AJCCBC, 19 December 2026).
   - `provided/` — the original downloaded challenge files (verbatim).
   - `community-writeup/` — the matched walkthrough + PoC script from the public
     writeup by Raphael Dale R. Ogbac (b0urbonn).
-  - `writeup.md` — our own writeup (present for the 11 challenges solved in our run).
+  - `writeup.md` — our own writeup (present for **all 23 challenge folders**; the
+    unsolved/no-data cases are documented honestly rather than invented).
+  - `solve.py` — our own working PoC where the reference had none (444 stego
+    extraction, 450 LFI reproduction) or at the challenge root.
   - `instance/` — for the 5 live web challenges, a runnable Docker reproduction.
 - `community-writeups/` — the complete external reference book (full `WRITEUP.md`,
   the 62-page PDF, all PoC scripts, the PoC index, and images), credited to b0urbonn.
@@ -77,7 +80,11 @@ no flag was preserved in either source.
 
 ## Credits
 
-- Our own solutions/writeups for the 11 challenges solved during the automated run.
+- Our own solutions/writeups for all 23 challenge folders. The 11 flags solved
+  during the automated run have full first-hand solutions; the remaining folders
+  have writeups reconstructed from the provided artifacts and the public reference,
+  with unsolved/no-data cases (432, 446, 450) explicitly labeled rather than invented.
+  Working PoCs we reconstructed: 444 (stego extraction) and 450 (LFI reproduction).
 - Complete reference writeup, PoCs, and screenshots by **Raphael Dale R. Ogbac
   (b0urbonn)** — see [community-writeups/](community-writeups/). Reproduced here with
   attribution as a study/reference archive.
