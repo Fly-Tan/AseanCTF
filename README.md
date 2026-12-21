@@ -88,3 +88,20 @@ no flag was preserved in either source.
 - Complete reference writeup, PoCs, and screenshots by **Raphael Dale R. Ogbac
   (b0urbonn)** — see [community-writeups/](community-writeups/). Reproduced here with
   attribution as a study/reference archive.
+
+## Additional solved challenges (added 2026-12-19)
+
+Three more challenges were solved with confirmed flags but had no folder in the
+Web Exploitation category. They have been added with the same per-challenge
+structure (`description.md`, `challenge_file.txt`, `writeup.md`, and a matched
+`community-writeup/` with the reference walkthrough + PoC):
+
+| Challenge | Category | Flag |
+| --- | --- | --- |
+| Iron Monolith (452) | Web Exploitation | `AJCCBC{d3stroy_3v1l_c0rp_w1th_p4r1ty_zjG0LrJS5Pd32jI8}` |
+| NovaCorp Linked Pivot | Web Exploitation | `AJCCBC{n0v4c0rp_p4th_tr4v3rs4l_l1nk3d_mssql_xp_cmdsh3ll_tCGmaZ7LFEezJxsQ}` |
+| The Chemistry Teacher | OSINT / Web Exploitation | `AJCCBC{0s1nt_tr4ck3r_ch3m1st_l0c4t3d_72BqhhrIYFEtxSTl}` |
+
+These are additions only — no existing content was removed or modified. Web
+Exploitation is now the full 9/10 set (Danny's Secret 446 remains unsolved);
+`Heap Express (453)` had no preserved flag or artifacts and was not added.
