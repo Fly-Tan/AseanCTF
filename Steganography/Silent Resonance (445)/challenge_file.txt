@@ -1,0 +1,19 @@
+================================================================================
+CHALLENGE ARTIFACTS — Silent Resonance (ID 445)
+================================================================================
+Category : [ASEAN] Steganography
+Points   : 300
+Solves   : 81
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - silent-resonance.zip
+  - auditorium_ambient.wav
+  - sensor_telemetry.log
+
+Official flag:
+AJCCBC{ultr4s0n1c_c0v3rt_str34m-7b946b9a3e02bc26d15e3d8e51b28257}
+================================================================================
+
+All of these challenges were fully offline artifacts. No live website or nc
+service was required to solve them; the provided files under ./provided/ are
+the complete challenge handout. See writeup.md for the solution.

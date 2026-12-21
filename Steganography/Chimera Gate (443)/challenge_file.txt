@@ -1,0 +1,18 @@
+================================================================================
+CHALLENGE ARTIFACTS — Chimera Gate (ID 443)
+================================================================================
+Category : [ASEAN] Steganography
+Points   : 100
+Solves   : 115
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - chimera-gate.zip
+  - badge_verification.png
+
+Official flag:
+AJCCBC{p0lygl0t_tr41l3r-331c8cea864a8b3fd46202c4b4137a15}
+================================================================================
+
+All of these challenges were fully offline artifacts. No live website or nc
+service was required to solve them; the provided files under ./provided/ are
+the complete challenge handout. See writeup.md for the solution.

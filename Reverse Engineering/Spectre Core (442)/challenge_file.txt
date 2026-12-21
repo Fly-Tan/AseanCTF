@@ -1,0 +1,19 @@
+================================================================================
+CHALLENGE ARTIFACTS — Spectre Core (ID 442)
+================================================================================
+Category : [ASEAN] Reverse Engineering
+Points   : 200
+Solves   : 57
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - spectre_core.zip
+  - firmware.spc
+  - spectre_runner
+
+Official flag:
+AJCCBC{sp3ctr3_vm_d1s4ss3mbl3r-239e49647dcbff55196a86bd59272d1b}
+================================================================================
+
+All of these challenges were fully offline artifacts. No live website or nc
+service was required to solve them; the provided files under ./provided/ are
+the complete challenge handout. See writeup.md for the solution.

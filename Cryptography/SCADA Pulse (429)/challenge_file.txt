@@ -1,0 +1,18 @@
+================================================================================
+CHALLENGE ARTIFACTS — SCADA Pulse (ID 429)
+================================================================================
+Category : [ASEAN] Cryptography
+Points   : 100
+Solves   : 151
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - hydrapulse_telemetry.py
+  - telemetry_capture.json
+
+Official flag:
+AJCCBC{lc_prng_st4t3_r3c0v3ry-7d006fe85184fdb00350647e604acd3a}
+================================================================================
+
+All of these challenges were fully offline artifacts. No live website or nc
+service was required to solve them; the provided files under ./provided/ are
+the complete challenge handout. See writeup.md for the solution.

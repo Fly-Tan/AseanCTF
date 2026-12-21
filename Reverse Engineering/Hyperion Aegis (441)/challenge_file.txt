@@ -1,0 +1,19 @@
+================================================================================
+CHALLENGE ARTIFACTS — Hyperion Aegis (ID 441)
+================================================================================
+Category : [ASEAN] Reverse Engineering
+Points   : 300
+Solves   : 47
+
+Provided / recovered files (copied verbatim into ./provided/):
+  - hyperion_aegis.zip
+  - hyperion_sentinel
+  - README.md
+
+Official flag:
+AJCCBC{hyp3r10n_j1t_c0nstr41nts-cb7ea159e72dfa9a535bd140f02bffe6}
+================================================================================
+
+All of these challenges were fully offline artifacts. No live website or nc
+service was required to solve them; the provided files under ./provided/ are
+the complete challenge handout. See writeup.md for the solution.
