@@ -7,5 +7,5 @@ Solves   : 0
 Flag     : AJCCBC{mft_t1m3st0mp_4ds_hunt-faed7d39aa0e6c7222ce39fa48ef7f2f}
 
 Provided / recovered files (copied verbatim into ./provided/):
-  (none — live web service or online artifact)
+  - chronos_anomaly.zip
 ================================================================================
